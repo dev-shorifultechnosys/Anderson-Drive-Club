@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10234a">
+  <title>Sign In — Anderson Drive Club</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="login-body">
+  <div class="login-shell">
+    <section class="login-showcase">
+      <div class="showcase-overlay"></div>
+      <div class="login-brand"><span class="brand-mark">ADC</span><div><strong>Anderson Drive Club</strong><small>Drive It. Don't Own It.</small></div></div>
+      <div class="showcase-copy">
+        <span class="hero-pill">Enterprise Transportation Membership Platform</span>
+        <h1>Premium mobility, powered by one intelligent operating system.</h1>
+        <p>Deliver a hospitality-first member experience while managing rentals, fleet health, billing, support and franchise growth from one secure platform.</p>
+        <div class="login-capabilities">
+          <div><span class="cap-dot"></span><strong>Member-first</strong><small>Hospitality-led digital experience</small></div>
+          <div><span class="cap-dot"></span><strong>Fleet-connected</strong><small>Proactive Drive Pulse vehicle care</small></div>
+          <div><span class="cap-dot"></span><strong>Franchise-ready</strong><small>Built for multi-location growth</small></div>
+        </div>
+      </div>
+      <div class="showcase-footer">© 2026 Anderson Drive Club · High-fidelity frontend prototype · Illustrative data</div>
+    </section>
+    <section class="login-form-panel">
+      <div class="login-card">
+        <div class="mobile-login-visual d-lg-none">
+          <div class="mobile-login-brand"><span class="brand-mark">ADC</span><div><strong>Anderson Drive Club</strong><small>Drive It. Don't Own It.</small></div></div>
+          <div><span class="hero-pill">Member-first mobility</span><h3>One club. One connected experience.</h3></div>
+        </div>
+        <div class="eyebrow">Secure Workspace</div>
+        <h2>Welcome back.</h2>
+        <p class="text-secondary">Use the demo credentials below to explore the Anderson Drive Club operating platform.</p>
+        <form id="loginForm">
+          <label class="form-label">Work email</label>
+          <input class="form-control form-control-lg" type="email" value="admin@andersondriveclub.com" required autocomplete="username">
+          <div class="d-flex justify-content-between align-items-center mt-4"><label class="form-label mb-0">Password</label><button type="button" class="link-button">Forgot password?</button></div>
+          <div class="password-wrap"><input id="password" class="form-control form-control-lg" type="password" value="adc-demo-2026" required autocomplete="current-password"><button type="button" id="showPassword">Show</button></div>
+          <div class="form-check mt-3"><input class="form-check-input" type="checkbox" id="remember" checked><label class="form-check-label" for="remember">Keep me signed in on this device</label></div>
+          <button class="btn btn-primary btn-lg w-100 mt-4" type="submit">Access command center</button>
+        </form>
+        <div class="login-security"><span>✓</span><div><strong>Protected prototype workspace</strong><small>Role-based controls, MFA-ready flows and audited sensitive actions.</small></div></div>
+        <div class="prototype-note"><strong>Prototype note:</strong> No live payments, GPS commands, vehicle controls or third-party integrations are active in this demo.</div>
+      </div>
+    </section>
+  </div>
+  <script>
+    document.getElementById('showPassword').addEventListener('click', function(){const p=document.getElementById('password');p.type=p.type==='password'?'text':'password';this.textContent=p.type==='password'?'Show':'Hide';});
+    document.getElementById('loginForm').addEventListener('submit', function(e){e.preventDefault();window.location.href='index.html';});
+  </script>
+</body>
+</html>

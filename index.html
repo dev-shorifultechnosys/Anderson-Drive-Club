@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Anderson Drive Club enterprise transportation membership platform frontend prototype">
+  <meta name="theme-color" content="#10234a">
+  <title>Anderson Drive Club — Operations Platform</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-wrap">
+        <div class="brand-mark">ADC</div>
+        <div class="brand-copy">
+          <strong>Anderson Drive Club</strong>
+          <span>Drive It. Don't Own It.</span>
+        </div>
+        <button class="sidebar-close d-lg-none" id="sidebarClose" aria-label="Close sidebar">×</button>
+      </div>
+
+      <div class="sidebar-scroll">
+        <div class="nav-label">Command Center</div>
+        <nav class="sidebar-nav" id="sidebarNav">
+          <button class="nav-item active" data-page="dashboard"><span class="nav-icon" data-icon="dashboard"></span><span>Dashboard</span></button>
+          <button class="nav-item" data-page="crm"><span class="nav-icon" data-icon="users"></span><span>CRM & Customers</span><span class="nav-count">128</span></button>
+          <button class="nav-item" data-page="memberships"><span class="nav-icon" data-icon="membership"></span><span>Memberships</span></button>
+          <button class="nav-item" data-page="rentals"><span class="nav-icon" data-icon="car"></span><span>Rentals</span><span class="nav-count warning">9</span></button>
+          <button class="nav-item" data-page="fleet"><span class="nav-icon" data-icon="fleet"></span><span>Fleet Management</span></button>
+          <button class="nav-item" data-page="drivepulse"><span class="nav-icon" data-icon="pulse"></span><span>Drive Pulse</span><span class="live-dot"></span></button>
+          <button class="nav-item" data-page="membercare"><span class="nav-icon" data-icon="support"></span><span>MemberCare</span><span class="nav-count danger">14</span></button>
+        </nav>
+
+        <div class="nav-label">Finance & Operations</div>
+        <nav class="sidebar-nav">
+          <button class="nav-item" data-page="billing"><span class="nav-icon" data-icon="card"></span><span>Billing</span></button>
+          <button class="nav-item" data-page="reports"><span class="nav-icon" data-icon="chart"></span><span>Reports & Analytics</span></button>
+          <button class="nav-item" data-page="gps"><span class="nav-icon" data-icon="map"></span><span>GPS & Recovery</span></button>
+          <button class="nav-item" data-page="documents"><span class="nav-icon" data-icon="file"></span><span>Documents</span></button>
+          <button class="nav-item" data-page="communications"><span class="nav-icon" data-icon="message"></span><span>Communications</span></button>
+          <button class="nav-item" data-page="employees"><span class="nav-icon" data-icon="briefcase"></span><span>Employees</span></button>
+          <button class="nav-item" data-page="franchise"><span class="nav-icon" data-icon="building"></span><span>Franchise Network</span></button>
+        </nav>
+
+        <div class="nav-label">Portal Experiences</div>
+        <nav class="sidebar-nav">
+          <button class="nav-item" data-page="memberportal"><span class="nav-icon" data-icon="user"></span><span>Member Portal</span></button>
+          <button class="nav-item" data-page="employeeportal"><span class="nav-icon" data-icon="tasks"></span><span>Employee Portal</span></button>
+          <button class="nav-item" data-page="franchiseportal"><span class="nav-icon" data-icon="location"></span><span>Franchise Portal</span></button>
+          <button class="nav-item" data-page="mobileapp"><span class="nav-icon" data-icon="phone"></span><span>Mobile App Concept</span></button>
+        </nav>
+
+        <div class="nav-label">Strategy & Control</div>
+        <nav class="sidebar-nav">
+          <button class="nav-item" data-page="security"><span class="nav-icon" data-icon="shield"></span><span>Security Center</span></button>
+          <button class="nav-item" data-page="integrations"><span class="nav-icon" data-icon="plug"></span><span>Integration Hub</span></button>
+          <button class="nav-item" data-page="proposal"><span class="nav-icon" data-icon="layers"></span><span>Architecture & Roadmap</span></button>
+          <button class="nav-item" data-page="settings"><span class="nav-icon" data-icon="settings"></span><span>Platform Settings</span></button>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="system-health">
+          <span class="health-dot"></span>
+          <div><strong>Prototype environment</strong><small>Illustrative demo data only</small></div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <section class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn d-lg-none" id="sidebarOpen" aria-label="Open sidebar"><span class="menu-lines"></span></button>
+          <div>
+            <div class="eyebrow" id="pageEyebrow">Command Center</div>
+            <h1 id="pageTitle">Executive Dashboard</h1>
+          </div>
+          <span class="prototype-badge d-none d-md-inline-flex">Prototype · Illustrative Data</span>
+        </div>
+        <div class="topbar-center d-none d-lg-flex">
+          <div class="global-search">
+            <span class="search-glyph">⌕</span>
+            <input id="globalSearch" type="search" placeholder="Search members, vehicles, payments..." autocomplete="off">
+            <kbd>⌘ K</kbd>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <select class="form-select location-select" id="locationSelect" aria-label="Location">
+            <option>Corporate — All Locations</option>
+            <option>Atlanta, GA</option>
+            <option>Charlotte, NC</option>
+            <option>Nashville, TN</option>
+            <option>Orlando, FL</option>
+          </select>
+          <button class="icon-btn d-lg-none" id="mobileSearchButton" title="Search" aria-label="Search">⌕</button>
+          <button class="icon-btn" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">◐</button>
+          <button class="icon-btn notification-btn" id="notificationButton" title="Notifications" aria-label="Notifications">◌<span>7</span></button>
+          <div class="profile-menu dropdown">
+            <button class="profile-trigger" data-bs-toggle="dropdown" aria-expanded="false">
+              <span class="avatar">AJ</span>
+              <span class="profile-copy d-none d-xl-block"><strong>Alex Johnson</strong><small>Corporate Administrator</small></span>
+              <span class="profile-caret">⌄</span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+              <li><button class="dropdown-item">My profile</button></li>
+              <li><button class="dropdown-item" data-page-jump="security">Security settings</button></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="login.html">Sign out</a></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+
+      <main class="content-area" id="pageContent"></main>
+    </section>
+  </div>
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="notificationPanel" aria-labelledby="notificationPanelLabel">
+    <div class="offcanvas-header">
+      <div><div class="eyebrow">Activity Center</div><h5 class="offcanvas-title" id="notificationPanelLabel">Notifications</h5></div>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body" id="notificationList"></div>
+  </div>
+
+  <div class="modal fade" id="searchModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header"><div><div class="eyebrow">Global Search</div><h5 class="modal-title">Find a record</h5></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+        <div class="modal-body"><input id="mobileGlobalSearch" class="form-control form-control-lg" type="search" placeholder="Member, vehicle, payment or ticket..."><div class="search-help">Press Enter to open the matching prototype record.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="actionModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header">
+          <div><div class="eyebrow" id="modalEyebrow">Create record</div><h5 class="modal-title" id="modalTitle">New item</h5></div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="actionForm">
+          <div class="modal-body" id="modalBody"></div>
+          <div class="modal-footer"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Cancel</button><button type="submit" class="btn btn-primary" id="modalSubmit">Save record</button></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="detailModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header"><div><div class="eyebrow">Record Overview</div><h5 class="modal-title" id="detailTitle">Details</h5></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+        <div class="modal-body" id="detailBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="appToast" class="toast border-0 shadow" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="toast-header"><span class="toast-brand">ADC</span><strong class="me-auto">Anderson Drive Club</strong><small>Now</small><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button></div>
+      <div class="toast-body" id="toastMessage">Action completed.</div>
+    </div>
+  </div>
+
+  <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
